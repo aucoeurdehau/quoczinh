@@ -1,1 +1,3 @@
-GitHub Pages: create a public repository, upload all contents of this folder (including images), then Settings > Pages > Deploy from a branch > main > / (root) > Save. Contact details and official English award titles should be confirmed before publication. All original images retained.
+QUOC ZINH | Fashion designer portfolio
+Real name: Nguyen Van Quoc.
+Deploy the contents of this directory to the existing GitHub Pages repository.
