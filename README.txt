@@ -1,1 +1,1 @@
-Quoc Zinh / Nguyen Van Quoc. Upload all files and images folder to GitHub repository root. Settings > Pages > Deploy from a branch > main / root. No build required. Confirm award names, sales figures and image publication permissions before public release.
+GitHub Pages: create a public repository, upload all contents of this folder (including images), then Settings > Pages > Deploy from a branch > main > / (root) > Save. Contact details and official English award titles should be confirmed before publication. All original images retained.
